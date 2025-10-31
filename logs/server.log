@@ -1,0 +1,5 @@
+
+> apple-airpods-3d-site@1.0.0 dev
+> vite --port 3000
+
+sh: 1: vite: not found
